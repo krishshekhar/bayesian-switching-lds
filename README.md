@@ -264,8 +264,3 @@ Produces regime CSVs and comparison figures under `results/` (see that script fo
 3. Y. W. Teh et al. (2006). *Hierarchical Dirichlet Processes.* JASA (HDP / weak-limit background).
 4. M. Escobar, M. West (1995). *Bayesian Density Estimation and Inference Using Mixtures.* JASA (concentration sampling ideas).
 
----
-
-## License / course use
-
-Academic / coursework project structure; add your institution’s license or `LICENSE` file if distributing beyond the course.
